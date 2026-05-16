@@ -1,0 +1,95 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+
+<h1 class="mb-4">
+    📊 Dashboard Acadêmico
+</h1>
+
+<div class="mb-4">
+
+    <a href="/chamados/" class="btn btn-primary">
+
+        ➕ Novo Chamado
+
+    </a>
+
+    <a href="/lista-chamados/" class="btn btn-dark ms-2">
+
+        📋 Ver Chamados
+
+    </a>
+
+    <a href="/professor/" class="btn btn-success ms-2">
+
+        👨‍🏫 Área Professor
+
+    </a>
+
+</div>
+
+<div class="row g-4">
+
+    <div class="col-md-4">
+
+        <div class="card shadow border-0">
+
+            <div class="card-body text-center">
+
+                <h5>
+                    Chamados
+                </h5>
+
+                <h2>
+                    {{ total_chamados }}
+                </h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="card shadow border-0">
+
+            <div class="card-body text-center">
+
+                <h5>
+                    Dúvidas
+                </h5>
+
+                <h2>
+                    {{ total_duvidas }}
+                </h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="card shadow border-0">
+
+            <div class="card-body text-center">
+
+                <h5>
+                    Professores
+                </h5>
+
+                <h2>
+                    {{ total_professores }}
+                </h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
